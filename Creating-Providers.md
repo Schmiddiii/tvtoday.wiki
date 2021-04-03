@@ -1,0 +1,1 @@
+To create a new provider, you have to implement the trait `Provider` defined in `src/model/provider.rs`. Please do that in a separate file in the folder `src/model/providers/`. To implement the trait, please take a look at the struct `TvSpielfilm` implementing `Provider` in `src/model/providers/tv_spielfilm.rs`.
